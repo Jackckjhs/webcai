@@ -1,0 +1,307 @@
+<!doctype html><html lang="zh-Hant"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>乘法故事應用題</title><style>
+*{box-sizing:border-box}[hidden]{display:none!important}body{margin:0;background:#eff6f5;color:#203641;font-family:"Microsoft JhengHei",sans-serif}button{font:inherit;cursor:pointer;touch-action:manipulation}button:focus-visible{outline:3px solid #ec9c25;outline-offset:2px}.app{width:min(1100px,calc(100% - 16px));min-height:calc(100dvh - 16px);margin:8px auto;border:2px solid #659c98;border-radius:16px;background:white;overflow:hidden;display:flex;flex-direction:column}.top{display:flex;justify-content:space-between;align-items:center;padding:8px 14px;background:#e0f2ef;gap:10px}.btn{border:0;border-radius:9px;background:#167f96;color:white;padding:10px 22px;min-height:46px;font-weight:bold}.alt{background:#647f87}.screen{padding:18px;flex:1}h1{font-size:32px;margin:0}h2{font-size:17px;margin:12px 0 8px;color:#526b71}.menuhead{display:flex;align-items:center;justify-content:space-between;gap:10px}.note{font-size:15px;color:#586c74;line-height:1.5;margin:8px 0}.levels{display:grid;grid-template-columns:repeat(3,1fr);gap:9px}.choice{background:#fff;border:2px solid #9fbcbf;border-radius:11px;min-height:65px;padding:9px;font-size:20px;color:#244c59;font-weight:bold}.choice small{display:block;font-size:14px;font-weight:normal;margin-top:4px}.selected{background:#def3ee;border-color:#087e88;box-shadow:inset 0 0 0 1px #087e88}.modes{display:grid;grid-template-columns:repeat(3,1fr);gap:9px}.startrow{text-align:center;margin-top:14px}.startrow .btn{font-size:23px;min-width:210px}.counts{display:flex;gap:18px;font-size:19px}#practice{display:flex;flex-direction:column;justify-content:center;gap:12px}.caption{font-size:16px;text-align:center;color:#586c74}.work{position:relative;display:flex;justify-content:center;align-items:center;gap:20px;min-height:330px}.sum{font-size:clamp(58px,7vw,86px);display:grid;grid-template-columns:.65em .9em .9em;grid-template-rows:.62em 1.1em 1.1em .07em 1.1em;align-items:center;justify-items:center;font-variant-numeric:tabular-nums}.digit{width:.8em;text-align:center;position:relative}.crossed:after{content:"";position:absolute;left:0;right:0;top:50%;border-top:4px solid #273b41;transform:rotate(-35deg)}.cell{border:2px solid #7292bd;border-radius:7px;background:#e3ebff;color:#203e68;padding:0;width:1.1em;height:1.12em;font-size:.76em;display:flex;align-items:center;justify-content:center;line-height:1;min-height:0;text-align:center;appearance:none;-webkit-appearance:none;font-family:Arial,"Microsoft JhengHei",sans-serif}.borrow{background:#e1f3df;border-color:#649474;color:#28532b;font-size:.43em;width:1.75em;height:1.3em}.bar{grid-column:1/4;grid-row:4;width:100%;border-top:4px solid #203641}.help{width:370px;max-width:100%;display:flex;flex-direction:column;gap:8px}.marksrow{display:flex;align-items:center;gap:6px}.label{font-size:17px;width:44px;flex-shrink:0}.marks{display:grid;grid-template-columns:repeat(10,29px);gap:2px}.dot{width:29px;height:32px;background:transparent;border:0;position:relative;padding:0}.dot:after{content:"";position:absolute;left:4px;right:4px;bottom:6px;border-bottom:3px solid #dfafb0}.dot.circle:after{inset:4px;width:23px;height:23px;border:2px solid #203641;border-radius:50%}.dot.removed:after{visibility:hidden}.dot.slashed:before{content:"";position:absolute;left:0;right:0;top:15px;border-top:3px solid #203641;transform:rotate(-35deg);z-index:2}.slash{width:42px;height:42px;border:1px solid #a8c0bf;border-radius:6px;background:white;position:relative;touch-action:none}.slash:after{content:"";position:absolute;left:4px;right:4px;top:20px;border-top:3px solid #203641;transform:rotate(-35deg)}.dragghost{position:fixed;pointer-events:none;z-index:200}.tools{display:flex;align-items:center;gap:8px;font-size:14px;color:#586c74}.actions{display:flex;justify-content:center;gap:14px}.summary{text-align:center;padding-top:70px}.summary p{font-size:24px}.feedback{position:fixed;inset:0;background:#ffffffe0;display:grid;place-items:center;z-index:100}.hidden{display:none!important}.feedback-box{width:min(460px,92vw);min-height:315px;padding:22px;border:4px solid #70a9a1;border-radius:20px;background:white;text-align:center}.feedback-pictures{display:flex;align-items:center;justify-content:center;gap:28px;min-height:160px}.feedback-pictures img{max-width:155px;max-height:180px;object-fit:contain}.feedback-main{font-size:60px;font-weight:bold}.feedback-detail{font-size:28px}.media-note{font-size:13px;color:#637880;min-height:18px;text-align:center}
+@media(max-width:700px){h1{font-size:25px}.screen{padding:12px}.levels{grid-template-columns:repeat(2,1fr)}.choice{font-size:17px;min-height:59px}.choice small{font-size:12px}.modes .choice{font-size:16px}.work{flex-wrap:wrap;gap:8px;min-height:0}.sum{font-size:62px}.help{width:350px}.counts{font-size:16px;gap:8px}.top{padding:6px}.btn{padding:8px 13px}.marks{grid-template-columns:repeat(10,27px)}.dot{width:27px}.caption{font-size:14px}.feedback-main{font-size:48px}}
+@media(max-height:650px) and (min-width:701px){.screen{padding:10px 18px}.choice{min-height:54px;padding:6px}.note{margin:4px 0}h2{margin:7px 0}.startrow{margin-top:8px}.sum{font-size:65px}.work{min-height:280px}#practice{gap:6px}}
+.title-group{display:flex;align-items:baseline;gap:14px;min-width:0}.title-group h1{flex-shrink:0;white-space:nowrap}.title-group .note{margin:0;font-size:14px;line-height:1.4}.menuhead>.btn{flex-shrink:0}@media(max-width:700px){.title-group{gap:8px}.title-group .note{font-size:12px}}@media(max-width:480px){.title-group h1{font-size:21px}.title-group .note{font-size:11px}.menuhead{gap:6px}.menuhead>.btn{padding:7px 9px}}
+
+body{background:#dcebe8}.app{background:#f0f6f3}.top{background:#d1e6df}.modes{grid-template-columns:repeat(2,1fr)}.sum{grid-template-columns:.65em .95em .95em .95em;grid-template-rows:.3em .65em 1.1em 1.1em .07em 1.1em}.bar{grid-column:1/5;grid-row:5}.place{font-size:17px;color:#61756c}.carry{background:#f9e8df;border-color:#b78065;color:#a44e29;font-size:.43em;width:1.75em;height:1.4em}.active{outline:4px solid #e9aa3e;outline-offset:3px}.cell:disabled{opacity:.8;cursor:default}.help{width:390px;border:2px solid #9dbcb1;background:#e3eee7;padding:18px;border-radius:14px;min-height:230px}.help h2{font-size:23px;margin:0 0 14px}.help p{font-size:22px;line-height:1.6;margin:10px 0}.equation{display:flex;align-items:center;gap:10px;font-size:30px;flex-wrap:wrap}.mini{font-size:26px;width:58px;height:56px}.steps{font-size:16px;color:#5a7266}.work{gap:40px}.title-group{flex-wrap:wrap;gap:5px 14px}.feedback-box{background:#eaf3ed;box-shadow:0 8px 30px #607d8b55}.feedback-pictures:has(img:not([hidden])){min-height:160px}.feedback-pictures{min-height:0}.cell{touch-action:manipulation}@media(max-width:700px){.work{gap:18px;flex-direction:column}.help{width:min(390px,100%);min-height:180px;padding:12px}.help h2{font-size:20px}.help p{font-size:18px}.equation{font-size:25px}.sum{font-size:60px}.title-group h1{white-space:normal}.feedback-detail{font-size:22px}} 
+
+.modes{grid-template-columns:repeat(3,1fr)}
+.sum.multilayer{grid-template-rows:.3em .65em .65em 1.1em 1.1em .07em 1.1em}
+.sum.multilayer #carryHundreds,.sum.multilayer #carryTens{grid-row:3!important}
+.sum.multilayer #topTens,.sum.multilayer #topOnes{grid-row:4!important}
+.sum.multilayer #multiplier,.sum.multilayer span[style="grid-column:1;grid-row:4"]{grid-row:5!important}
+.sum.multilayer .bar{grid-row:6}
+.sum.multilayer #answerHundreds,.sum.multilayer #answerTens,.sum.multilayer #answerOnes{grid-row:7!important}
+.steps{font-size:18px;font-weight:bold;line-height:1.6}.caption#hint{max-width:850px;align-self:center;line-height:1.7}
+@media(max-width:480px){.modes{grid-template-columns:1fr}.sum.multilayer{font-size:58px}}
+
+.caption#hint.vertical-prompt{font-size:25px;font-weight:700;color:#183f45;background:#fff2c9;border:2px solid #c59334;border-radius:12px;padding:12px 18px;width:min(850px,100%);line-height:1.6}
+.prompt-flash{animation:promptPulse .65s ease-in-out 3}
+@keyframes promptPulse{0%,100%{background:#fff2c9;box-shadow:0 0 0 0 transparent}50%{background:#ffdda0;box-shadow:0 0 0 4px #d9a34d55}}
+@media(max-width:700px){.caption#hint.vertical-prompt{font-size:21px;padding:10px 12px}}
+@media(prefers-reduced-motion:reduce){.prompt-flash{animation:none}}
+
+.sum.multilayer{grid-template-rows:.3em 0 .65em .65em 1.1em 1.1em .07em 1.1em}
+.sum.multilayer.extra-carry{grid-template-rows:.3em .65em .65em .65em 1.1em 1.1em .07em 1.1em}
+.sum.multilayer #carryHundreds{grid-row:2!important}
+.sum.multilayer #productHundreds,.sum.multilayer #productTens{grid-row:3!important}
+.sum.multilayer #carryTens{grid-row:4!important}
+.sum.multilayer #topTens,.sum.multilayer #topOnes{grid-row:5!important}
+.sum.multilayer #multiplier,.sum.multilayer span[style="grid-column:1;grid-row:4"]{grid-row:6!important}
+.sum.multilayer .bar{grid-row:7}
+.sum.multilayer #answerHundreds,.sum.multilayer #answerTens,.sum.multilayer #answerOnes{grid-row:8!important}
+
+/* 明亮教學配色：粉紅、亮黃、薄荷綠，搭配深色文字 */
+body{background:#e9f4ff;color:#17334b}
+.app{background:#fffdf0;border-color:#197ab0}
+.top{background:#a5e1ce;color:#153b45;border-bottom:2px solid #26896f}
+h1{color:#095c91}h2{color:#23445e}.note,.caption,.media-note,.steps{color:#304e60}
+.btn{background:#086499;color:#fff;border:2px solid #064d78;box-shadow:0 2px 0 #064d7826}
+.btn.alt{background:#4c597b;color:#fff;border-color:#354160}
+.btn:hover{filter:brightness(.94)}
+#levels .choice{background:#ffd2d8;border-color:#bd5768;color:#612d40}
+#levels .choice:nth-child(3n+2){background:#fff477;border-color:#a89316;color:#4f4514}
+#levels .choice:nth-child(3n){background:#a4e4cb;border-color:#288267;color:#174f41}
+#levels .choice:nth-child(7){background:#cbdcff;border-color:#5276b3;color:#233f72}
+.choice small{color:inherit}
+#modes .choice:nth-child(1){background:#ffc7d2;border-color:#bd5768;color:#612d40}
+#modes .choice:nth-child(2){background:#fff477;border-color:#a89316;color:#4f4514}
+#modes .choice:nth-child(3){background:#a4e4cb;border-color:#288267;color:#174f41}
+#levels .choice.selected,#modes .choice.selected{border:3px solid #075b93;box-shadow:inset 0 0 0 2px #fff,0 0 0 2px #075b93;color:#12344c}
+.sum{color:#173d58}.place{color:#294b63;font-weight:bold}
+.cell{background:#d5e7ff;border-color:#3976a7;color:#163e64}
+.cell.carry{background:#ffe1b0;border-color:#a36a20;color:#6a390e}
+.cell.upper{background:#ffd0de;border-color:#aa546c;color:#67243f}
+.cell:disabled{opacity:1}
+.cell.active{outline-color:#c65b13;background:#fff5b9;box-shadow:0 0 0 2px #fff}
+.bar{border-color:#224c67}
+.help{background:#b9e9d6;border-color:#338268;color:#173f38}
+.help h2{color:#164f43}.help p,.help .steps{color:#234f43}
+.help .mini{background:#fff5b9;border-color:#a38626;color:#493911}
+.caption#hint.vertical-prompt{background:#fff29a;border-color:#a98017;color:#463608}
+@keyframes promptPulse{0%,100%{background:#fff29a;box-shadow:0 0 0 0 transparent}50%{background:#ffdb74;box-shadow:0 0 0 4px #b4852d55}}
+.feedback{background:#ecf5ffdf}
+.feedback-box{background:#c7efda;border-color:#258361;color:#124d37;box-shadow:0 8px 30px #27567340}
+.feedback.is-wrong .feedback-box{background:#ffdde3;border-color:#b65168;color:#742b40}
+.feedback-main{color:inherit}.feedback-detail{color:inherit}
+
+/* 粗框線：答案／進位／小算式 4px，作答中橘框 5px */
+.cell{border-width:4px}
+.cell.active{outline:5px solid #c65b13;outline-offset:3px}
+.choice,.btn{border-width:4px}
+#levels .choice.selected,#modes .choice.selected{border-width:5px}
+.feedback-box{border-width:6px}
+
+
+body{background:#bfd1df}.app{background:#f4f0db;border:4px solid #22618b}.top{background:#77c4ae}h1{color:#124f79}
+#levels .choice,#modes .choice:nth-child(1){background:#efa9b8;color:#542336}
+#levels .choice:nth-child(3n+2),#modes .choice:nth-child(2){background:#e8d451;color:#403807}
+#levels .choice:nth-child(3n),#modes .choice:nth-child(3){background:#78c9a8;color:#123e30}
+#levels .choice:nth-child(7){background:#a8c4eb}.help{background:#8ed2b8;border:4px solid #267557}
+#storyPanel{background:#b8cee5;border:4px solid #426f9a;border-radius:14px;padding:12px 18px}#storyLabel{font-size:18px;color:#234b71}#storyIntro{font-size:25px;font-weight:bold;line-height:1.6;margin:5px 0 10px}#priceList{display:grid;grid-template-columns:repeat(4,1fr);gap:10px}.price{background:#edf3fa;border:3px solid #5882a9;border-radius:9px;padding:10px;font-size:21px;font-weight:bold;line-height:1.5;color:#183b5c}
+#question{font-size:28px;font-weight:bold;line-height:1.6;padding:10px 14px;color:#42300b;background:#e8d682;border-radius:10px}#opPick{text-align:center;font-size:25px;padding:18px 0}#opPick .actions{margin-top:18px;flex-wrap:wrap}#calculation .work{min-height:310px;padding:15px 0;gap:34px}.sum{font-size:70px}.cell{background:#bfd5ee}.cell.active{background:#ffec99}#hint{margin:8px auto 15px}.feedback-box{background:#9cdbb9}.feedback.is-wrong .feedback-box{background:#efb3c1}
+@media(max-width:800px){#priceList{grid-template-columns:repeat(2,1fr)}#storyIntro{font-size:23px}.price{font-size:20px}#question{font-size:24px}#calculation .work{gap:22px;flex-wrap:wrap}.help{width:340px}.sum{font-size:61px}}
+@media(max-width:480px){#storyPanel{padding:9px}#storyIntro{font-size:21px}.price{font-size:18px;padding:7px}#question{font-size:22px}.sum{font-size:58px}#opPick{font-size:22px}}
+
+#practice{justify-content:flex-start;gap:8px;padding:10px 16px}#storyPanel{padding:7px 12px}#storyLabel{font-size:16px}#storyIntro{font-size:23px;line-height:1.4;margin:3px 0 7px}#priceList{gap:7px}.price{padding:5px 8px;font-size:20px}
+#workspace{display:grid;grid-template-columns:minmax(0,1fr) minmax(320px,1fr);gap:18px;align-items:center}#reading{min-width:0;align-self:start;padding-top:10px}#question{font-size:27px;line-height:1.6;padding:12px 14px}.help{width:100%;min-height:0;margin-top:12px;padding:10px 14px;gap:4px}.help h2{font-size:21px;margin:4px 0}.help p{font-size:19px;line-height:1.5;margin:4px 0}.steps{font-size:16px}.equation{font-size:27px;gap:8px}.mini{width:49px;height:49px}
+#calculation .work{min-height:0;padding:10px 0;gap:0}.sum{font-size:66px}#hint{margin:0 auto;font-size:17px;line-height:1.5}.caption#hint.vertical-prompt{font-size:20px;padding:7px 10px;line-height:1.5}.media-note{min-height:0}#practice>.actions{position:sticky;bottom:0;background:#f4f0db;padding:7px 0;z-index:3}.btn{padding:7px 19px}#opSign{font:inherit;color:#5c3509;background:#f5cf72;border:4px solid #9b5c11;border-radius:10px;width:.85em;min-width:48px;height:1.05em;display:flex;align-items:center;justify-content:center;line-height:1}#opSign:focus-visible{outline:5px solid #c65b13;outline-offset:3px}
+@media(min-width:701px) and (max-height:800px){.sum{font-size:58px}.sum.multilayer{font-size:58px}#storyIntro{font-size:21px}.price{font-size:19px}#workspace{gap:14px}#question{font-size:25px}.help p{font-size:18px}.caption#hint.vertical-prompt{font-size:18px}}
+@media(min-width:701px) and (max-width:850px){#workspace{grid-template-columns:minmax(0,1fr) 300px;gap:12px}#priceList{grid-template-columns:repeat(4,1fr)}.price{font-size:17px}#question{font-size:24px}.sum{font-size:58px}.help p{font-size:18px}}
+@media(max-width:700px){#workspace{grid-template-columns:minmax(0,1fr) 270px;gap:10px}#practice{padding:8px}.sum,.sum.multilayer{font-size:53px}#question{font-size:21px;padding:8px}.help{padding:8px}.help p{font-size:16px}.equation{font-size:20px}.mini{width:38px;height:42px;font-size:23px}#storyIntro{font-size:20px}.price{font-size:18px}}
+@media(max-width:540px){#workspace{grid-template-columns:1fr}#reading{padding-top:0}.help{margin-top:8px}#question{font-size:23px}.sum,.sum.multilayer{font-size:58px}#calculation .work{padding:5px 0}.price{font-size:17px}}
+#priceList{display:none}#storyPanel{border:0;background:transparent;border-radius:0;padding:4px 2px}#storyIntro{font-weight:normal;line-height:1.65;margin:3px 0 5px}.readable{position:relative;min-height:44px}.story-readable #storyIntro{padding-right:54px}.question-readable #question{padding-right:62px;min-height:60px}.speak-button{position:absolute;right:3px;top:0;width:44px;height:44px;padding:0;border:2px solid #436986;border-radius:9px;background:#e4eff8;color:#193d59;font-size:23px;line-height:1;display:flex;align-items:center;justify-content:center;z-index:1;touch-action:manipulation}.question-readable .speak-button{right:7px;top:7px}.speak-button.speaking{background:#ffdf84;border-color:#9b5c11}.speak-button:focus-visible{outline:4px solid #c65b13;outline-offset:2px}.sum.multilayer #opSign,.sum.multilayer #bottomTens{grid-row:6!important}.sum .operand{font:inherit;font-family:Arial,"Microsoft JhengHei",sans-serif;font-size:1em;line-height:1;width:.88em;height:1em;padding:0;border:2px solid #6c88a1;border-radius:7px;background:#eef4fb;color:#173d58;display:flex;align-items:center;justify-content:center;touch-action:manipulation;position:relative}.sum .operand:disabled{opacity:1;color:#173d58}.sum #answerHundreds,.sum #answerTens,.sum #answerOnes{font-size:1em;width:.88em;height:1em}.sum.multilayer #bottomTens{grid-row:6!important}
+#top{display:flex;align-items:center;gap:12px;padding:7px 12px}#top .counts{flex-shrink:0;gap:12px;white-space:nowrap}#top #caption{flex:1;min-width:0;margin:0;color:#000;font-size:24px;font-weight:900;line-height:1.3;text-align:center}#menuButton{flex-shrink:0;white-space:nowrap;padding:7px 12px}
+@media(max-width:950px){#top{gap:8px;padding:6px 8px}#top .counts{font-size:16px;gap:8px}#top #caption{font-size:20px}#menuButton{font-size:16px;padding:6px 8px}}
+@media(max-width:650px){#top{flex-wrap:wrap}#top #caption{order:-1;flex-basis:100%;font-size:21px}#top .counts{flex:1}}
+</style></head><body><main class="app"><header class="top" id="top" hidden><div class="counts"><span>第 <b id="progress">1</b>/12 題</span><span>答對 <b id="right">0</b></span><span>答錯 <b id="wrong">0</b></span></div><div class="caption" id="caption"></div><button class="btn alt" id="menuButton">回選單</button></header>
+<section class="screen" id="menu"><div class="menuhead"><div class="title-group"><h1>乘法故事應用題</h1><p class="note">每回兩個故事，共12題：8題乘法、2題加法、2題減法。</p></div><button class="btn alt" id="back">回上頁</button></div><h2>乘法數值難度（加減法最多進借位一次）</h2><div class="levels" id="levels"></div><h2>輔助方式</h2><div class="modes" id="modes"></div><div class="startrow"><button class="btn" id="start">開始練習</button></div></section>
+<section class="screen" id="practice" hidden><section id="storyPanel"><b id="storyLabel"></b><div class="readable story-readable"><button type="button" class="speak-button" id="readStory" aria-label="朗讀完整情境" title="朗讀情境">🔊</button><p id="storyIntro"></p></div><div id="priceList"></div></section><div id="workspace"><div id="reading"><div class="readable question-readable"><button type="button" class="speak-button" id="readQuestion" aria-label="朗讀目前題目" title="朗讀題目">🔊</button><div id="question" aria-live="polite"></div></div><aside class="help" id="help"><div class="steps" id="stepLabel"></div><h2 id="stepTitle"></h2><div class="equation" id="equation"></div><p id="stepNote"></p></aside></div><div id="calculation"><div class="work"><div class="sum" id="sum">
+<span class="place" style="grid-column:2;grid-row:1">百位</span><span class="place" style="grid-column:3;grid-row:1">十位</span><span class="place" style="grid-column:4;grid-row:1">個位</span>
+<button class="cell carry upper" hidden id="productHundreds" style="grid-column:2;grid-row:2" aria-label="十位相乘結果的十位數"></button><button class="cell carry upper" hidden id="productTens" style="grid-column:3;grid-row:2" aria-label="十位相乘結果的個位數"></button><button class="cell carry" id="carryHundreds" style="grid-column:2;grid-row:2" aria-label="進到百位的數"></button><button class="cell carry" id="carryTens" style="grid-column:3;grid-row:2" aria-label="進到十位的數"></button>
+<button type="button" class="operand" id="topTens" style="grid-column:3;grid-row:3" aria-label="上排十位，點按輸入0至9"></button><button type="button" class="operand" id="topOnes" style="grid-column:4;grid-row:3" aria-label="上排個位，點按輸入0至9"></button><button id="opSign" type="button" aria-label="選擇運算符號，點按切換加減乘" style="grid-column:1;grid-row:4">？</button><button type="button" id="bottomTens" style="grid-column:3;grid-row:4" class="operand" aria-label="下排十位，點按輸入0至9"></button><button type="button" id="multiplier" style="grid-column:4;grid-row:4" class="operand" aria-label="下排個位，點按輸入0至9"></button><span class="bar"></span>
+<button class="cell" id="answerHundreds" style="grid-column:2;grid-row:6" aria-label="答案百位"></button><button class="cell" id="answerTens" style="grid-column:3;grid-row:6" aria-label="答案十位"></button><button class="cell" id="answerOnes" style="grid-column:4;grid-row:6" aria-label="答案個位"></button></div></div>
+</div></div><div class="caption" id="hint" role="status" aria-live="polite"></div><div class="actions"><button class="btn" id="check">作答</button><button class="btn alt" id="reset">重填</button></div><div class="media-note" id="mediaNote"></div></section><section class="screen summary" id="finish" hidden><h1>完成 12 題</h1><p>第一次就答對：<b id="firstRight"></b> 題</p><p>答錯次數：<b id="finalWrong"></b> 次</p><p>得分：<b id="score"></b> 分</p><div class="actions"><button class="btn" id="again">再練習一次</button><button class="btn alt" id="finishMenu">回選單</button></div></section></main><div id="feedback" class="feedback hidden" role="status" aria-live="assertive"><div class="feedback-box"><div class="feedback-pictures"><img id="talkGif" alt=""><img id="resultGif" alt=""></div><div class="feedback-main" id="feedbackMain"></div><div class="feedback-detail" id="feedbackDetail"></div></div></div>
+<audio id="feedbackAudio" preload="auto"></audio>
+<script>
+(()=>{
+const $=id=>document.getElementById(id),TOTAL=12;
+const names=['整十數・不進位','一般不進位','個位進到十位','十位進到百位','兩次進位','加上進位才滿十','綜合練習'];
+const examples=['20 × 3 = 60','23 × 2 = 46','27 × 3 = 81','43 × 3 = 129','49 × 3 = 147','25 × 4 = 100','以上六種題型混合'];
+const modes=['無輔助','直式多層輔助','分步算式輔助'];
+let level=0,mode=0,q,queue=[],index=0,right=0,wrong=0,first=0,attempts=0,pending=false,timer=0,session=0,step=0,steps=[];
+const pools=Array.from({length:6},()=>[]);
+for(let a=10;a<=99;a++)for(let b=2;b<=9;b++){
+ const u=a%10*b,c=Math.floor(u/10),t=Math.floor(a/10)*b,s=t+c;
+ const type=u<10?(s<10?(a%10===0?0:1):3):(s<10?2:(t<10?5:4));
+ pools[type].push({a,b,type});
+}
+function shuffle(a){for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a}
+function unusedBuildQueue(l){let bags={},order=[],out=[];for(let i=0;i<TOTAL;i++){if(i%6===0)order=shuffle([0,1,2,3,4,5]);const type=l===6?order[i%6]:l;if(!bags[type]?.length)bags[type]=shuffle([...pools[type]]);out.push({...bags[type].pop()})}return out}
+function choose(id,labels,key){labels.forEach((name,i)=>{const el=document.createElement('button');el.className='choice'+(i===0?' selected':'');el.textContent=name;const small=document.createElement('small');small.textContent=key==='level'?examples[i]:['直接填寫直式答案','十位相乘達兩位數時，結果填在最上排','左右同時填寫、一起檢查；顯示步數'][i];el.append(small);el.onclick=()=>{if(key==='level')level=i;else mode=i;$(id).querySelectorAll('button').forEach(b=>{b.classList.toggle('selected',b===el);b.setAttribute('aria-pressed',b===el)})};el.setAttribute('aria-pressed',i===0);$(id).append(el)})}
+choose('levels',names,'level');choose('modes',modes,'mode');
+function screen(name){['menu','practice','finish'].forEach(id=>$(id).hidden=id!==name);$('top').hidden=name==='menu'}
+function cleanup(){stopReading();clearTimeout(timer);session++;pending=false;$('feedback').classList.add('hidden');$('feedbackAudio').pause()}
+function counts(){$('progress').textContent=Math.min(index+1,TOTAL);$('right').textContent=right;$('wrong').textContent=wrong}
+const fields=['productHundreds','productTens','carryHundreds','carryTens','answerHundreds','answerTens','answerOnes'];
+function cycle(el){if(pending||el.disabled)return;const max=el.id==='productTens'&&q.op==='-'?10:9;el.textContent=el.textContent===''?'0':Number(el.textContent)>=max?'':String(Number(el.textContent)+1)}
+fields.forEach(id=>$(id).onclick=()=>cycle($(id)));
+function makeSteps(){
+const u=q.a%10*q.b,c=Math.floor(u/10),t=Math.floor(q.a/10)*q.b,s=t+c;
+const answer={answerTens:s%10,...(s>=10?{answerHundreds:Math.floor(s/10)}:{})};
+const out=[{title:'算個位，填入直式',expr:`${q.a%10} × ${q.b} ＝`,value:u,fields:{answerOnes:u%10,...(c?{carryTens:c}:{})},note:c?'左邊填相乘結果；右邊個位填幾個一、進位格填幾個十。左右框內都填好，再按檢查。':'左邊填相乘結果，右邊填答案個位。左右框內都填好，再按檢查。'}];
+out.push({title:c?'計算十位':'算十位，完成直式',expr:`${Math.floor(q.a/10)} × ${q.b} ＝`,value:t,fields:c?{}:answer,note:c?'先在左邊算出十位相乘的結果，下一步再加上進位。':'左邊填相乘結果，右邊填答案十位與需要的百位。左右框內都填好，再按檢查。',done:!c});
+if(c)out.push({title:'加上進位，完成直式',expr:`${t} ＋ ${c} ＝`,value:s,fields:answer,note:'左邊加上進位，右邊把結果分別填入答案十位與需要的百位。左右框內都填好，再按檢查。',done:true});
+return out;
+}
+function reset(){step=0;fields.forEach(id=>{$(id).textContent='';$(id).disabled=false;$(id).classList.remove('active')});showStep()}
+function showMultiplicationStep(){
+const vertical=mode===1,t=Math.floor(q.a/10)*q.b,c=Math.floor(q.a%10*q.b/10),extra=Math.floor((t%10+c)/10),two=t>=10||extra>0;
+$('hint').classList.toggle('vertical-prompt',vertical);$('hint').classList.remove('prompt-flash');
+$('sum').classList.toggle('multilayer',vertical&&two);$('sum').classList.toggle('extra-carry',vertical&&extra>0);
+$('productHundreds').hidden=!(vertical&&t>=10);$('productTens').hidden=!(vertical&&two);
+$('carryHundreds').hidden=mode!==1||extra===0;$('carryTens').hidden=mode===0||c===0;
+fields.forEach(id=>{$(id).disabled=mode!==0;$(id).classList.remove('active')});
+$('help').hidden=mode!==2;$('check').textContent=mode?'檢查這一步':'作答';
+$('hint').textContent='數字格按一下從 0 開始，繼續按可換數字。';
+if(!mode)return;
+const s=steps[step];
+const progress=`共 ${steps.length} 步｜目前第 ${step+1} 步｜完成這一步後還剩 ${steps.length-step-1} 步`;
+$('stepLabel').textContent=progress;$('stepTitle').textContent=s.title;$('stepNote').textContent=s.note;
+$('equation').replaceChildren();
+if(vertical){
+$('hint').textContent=s.title+'：'+s.note;
+$('hint').classList.remove('prompt-flash');void $('hint').offsetWidth;$('hint').classList.add('prompt-flash');
+Object.keys(s.fields||{}).forEach(id=>{$(id).disabled=false;$(id).classList.add('active')});
+return;
+}
+if(s.expr){const text=document.createElement('span');text.textContent=s.expr;$('equation').append(text);for(const place of [10,1]){const b=document.createElement('button');b.className='cell mini active';b.id=place===10?'miniTens':'miniOnes';b.setAttribute('aria-label',place===10?'小算式答案十位':'小算式答案個位');b.onclick=()=>cycle(b);$('equation').append(b)}}Object.keys(s.fields||{}).forEach(id=>{$(id).disabled=false;$(id).classList.add('active')})
+}
+function makeVerticalSteps(){
+const u=q.a%10*q.b,c=Math.floor(u/10),t=Math.floor(q.a/10)*q.b,s=t+c,extra=Math.floor((t%10+c)/10);
+const out=[{title:'填個位與進位',fields:{answerOnes:u%10,...(c?{carryTens:c}:{})},note:c?'先算個位乘乘數，個位答案寫在下方，進位寫在十位上方。':'先算個位乘乘數，把答案填在下方個位。'}];
+if(t>=10||extra)out.push({title:'計算十位相乘',fields:{...(t>=10?{productHundreds:Math.floor(t/10)}:{}),productTens:t%10},note:'十位乘乘數，將結果填在上排輔助格。'});
+if(extra)out.push({title:'加上進位，再進到百位',fields:{answerTens:s%10,carryHundreds:extra},note:'把上排十位數與下排進位相加；滿十再進 1，寫在更上方百位格，個位數填入答案十位。'});
+out.push({title:extra?'完成百位':'完成十位與百位',fields:{...(!extra?{answerTens:s%10}:{}),...(s>=10?{answerHundreds:Math.floor(s/10)}:{})},note:extra?'將上排百位數加上更上方的新進位，填入答案百位。':c?'十位相乘結果加上個位進來的數，直接填入答案十位與需要的百位。':'將十位相乘結果直接填入答案十位與需要的百位。',done:true});
+return out;
+}
+function oldRender(){q=queue[index];$('topTens').textContent=Math.floor(q.a/10);$('topOnes').textContent=q.a%10;$('multiplier').textContent=q.b;$('caption').textContent=names[level]+'｜'+modes[mode];attempts=0;pending=false;steps=mode===1?makeVerticalSteps():makeSteps();reset();counts();$('mediaNote').textContent=''}
+function start(){cleanup();queue=buildQueue(level);index=right=wrong=first=0;screen('practice');render()}
+const gifs={right:['true.gif','true2.gif','true3.gif','true4.gif','true5.gif','true6.gif','true7.gif'],wrong:['false.gif','false1.gif','false2.gif','false3.gif','false4.gif','false6.gif','false7.gif']};
+const sounds={right:['good0.wav','good1.wav','good2.wav','good3.wav','good4.wav','good5.wav','good6.wav'],wrong:['once0.wav','once1.wav','once2.wav','once3.wav','once4.wav','once5.wav']};const pick=a=>a[Math.floor(Math.random()*a.length)];
+function feedback(ok,done){stopReading();$('feedback').classList.toggle('is-wrong',!ok);const type=ok?'right':'wrong';$('feedbackMain').textContent=ok?'答對了！':'再試一次';$('feedbackDetail').textContent=ok?(mode===2&&!done?`完成第 ${step+1} 步，還剩 ${steps.length-step-1} 步`:'好棒！'):'慢慢算，沒關係';['talkGif','resultGif'].forEach(id=>$(id).hidden=false);$('talkGif').src='../feed/icons/'+(ok?'talk6.gif':'talk4.gif');$('resultGif').src='../feed/icons/'+pick(gifs[type]);$('resultGif').alt=ok?'答對了':'再試一次';$('feedback').classList.remove('hidden');const audio=$('feedbackAudio');audio.pause();audio.src='../feed/'+pick(sounds[type]);audio.play().catch(()=>{$('mediaNote').textContent='回饋聲音未播放，請確認音效檔案與裝置音量。'});const token=session;timer=setTimeout(()=>{if(token!==session)return;$('feedback').classList.add('hidden');audio.pause();pending=false;if(ok&&done){index++;if(index===TOTAL){$('firstRight').textContent=first;$('finalWrong').textContent=wrong;$('score').textContent=Math.round(first/TOTAL*100);screen('finish')}else render()}else if(ok&&opChosen){step++;showStep()}},1800)}
+['talkGif','resultGif'].forEach(id=>$(id).onerror=()=>{$(id).hidden=true;$('mediaNote').textContent='回饋動畫檔未載入，請確認 ../feed/icons/ 的檔案。'});
+$('feedbackAudio').onerror=()=>{$('mediaNote').textContent='回饋音效檔未載入，請確認 ../feed/ 的 WAV 檔案。'};
+
+$('check').onclick=()=>{if(pending)return;if(!validateOperands())return;if(!opChosen){$('hint').textContent='請先點按「？」選擇運算符號。';return}if(selectedOp!==q.op){pending=true;wrong++;attempts++;counts();feedback(false,false);return}if(mode&&!equationLocked){equationLocked=true;operandIds.forEach(id=>$(id).disabled=true);reset();return}let ok,done=!mode;
+if(mode){const s=steps[step];done=!!s.done;const expected={...(s.fields||{})};
+if(s.expr){const u=$('miniOnes').textContent,t=$('miniTens').textContent;if(u===''&&t===''){$('hint').textContent='請填好左邊答案與右邊橘色框內的格子，再一起檢查。';return}expected.miniOnes=s.value%10;if(s.value>=10||t!=='')expected.miniTens=Math.floor(s.value/10);}
+if(Object.keys(s.fields||{}).some(id=>$(id).textContent===''&&!(id==='answerTens'&&s.fields[id]===0&&q.result<10))){$('hint').textContent='請把所有橘色框內的格子填好，再一起檢查。';return}
+ok=Object.entries(expected).every(([id,v])=>Number($(id).textContent)===v);
+if(!ok&&mode===2){Object.entries(expected).forEach(([id,v])=>{if(Number($(id).textContent)!==v)$(id).textContent=''});$('hint').textContent='填對的已保留，請重新填寫空白格。';}
+}else{const u=$('answerOnes').textContent,t=$('answerTens').textContent,h=$('answerHundreds').textContent;if(u===''&&t===''&&h===''){$('hint').textContent='請至少填入一個答案數字；前面的空格可留空。';return}ok=Number(h||0)*100+Number(t||0)*10+Number(u||0)===q.result}
+pending=true;if(!ok){wrong++;attempts++}else if(done){right++;if(attempts===0)first++}counts();feedback(ok,done)};
+
+const storyTemplates=[{"intro": "愚公到飲料店，想買飲料請家人喝。", "items": [{"name": "紅茶", "unit": "杯", "price": 20}, {"name": "綠茶", "unit": "杯", "price": 25}, {"name": "豆漿", "unit": "杯", "price": 30}, {"name": "冬瓜茶", "unit": "杯", "price": 35}]}, {"intro": "玉兔到水果店，想買水果和朋友分享。", "items": [{"name": "蘋果", "unit": "個", "price": 22}, {"name": "柳橙", "unit": "個", "price": 26}, {"name": "芭樂", "unit": "個", "price": 32}, {"name": "奇異果", "unit": "個", "price": 36}]}, {"intro": "愚公到超商，準備買零食帶去野餐。", "items": [{"name": "乖乖", "unit": "包", "price": 23}, {"name": "科學麵", "unit": "包", "price": 27}, {"name": "米果", "unit": "包", "price": 33}, {"name": "洋芋片", "unit": "包", "price": 37}]}, {"intro": "玉兔到手搖飲店，想買飲料請朋友喝。", "items": [{"name": "奶茶", "unit": "杯", "price": 31}, {"name": "青茶", "unit": "杯", "price": 34}, {"name": "珍珠奶茶", "unit": "杯", "price": 38}, {"name": "檸檬紅茶", "unit": "杯", "price": 42}]}, {"intro": "愚公到文具店，準備買文具給孩子用。", "items": [{"name": "鉛筆", "unit": "枝", "price": 12}, {"name": "橡皮擦", "unit": "個", "price": 17}, {"name": "筆記本", "unit": "本", "price": 23}, {"name": "尺", "unit": "把", "price": 28}]}, {"intro": "玉兔到麵包店，想買點心當早餐。", "items": [{"name": "紅豆麵包", "unit": "個", "price": 35}, {"name": "奶酥麵包", "unit": "個", "price": 39}, {"name": "菠蘿麵包", "unit": "個", "price": 43}, {"name": "蛋塔", "unit": "個", "price": 46}]}, {"intro": "愚公到生活用品店，準備買家裡要用的東西。", "items": [{"name": "毛巾", "unit": "條", "price": 41}, {"name": "肥皂", "unit": "塊", "price": 44}, {"name": "海綿", "unit": "個", "price": 47}, {"name": "牙刷", "unit": "枝", "price": 49}]}, {"intro": "玉兔到餅乾店，想買餅乾和朋友分享。", "items": [{"name": "蘇打餅乾", "unit": "包", "price": 43}, {"name": "夾心餅乾", "unit": "包", "price": 49}, {"name": "蛋捲", "unit": "包", "price": 55}, {"name": "米餅", "unit": "包", "price": 58}]}, {"intro": "愚公到服飾店，準備買小物給家人用。", "items": [{"name": "襪子", "unit": "雙", "price": 46}, {"name": "手帕", "unit": "條", "price": 53}, {"name": "手套", "unit": "雙", "price": 57}, {"name": "髮圈", "unit": "個", "price": 64}]}];
+let opChosen=false,selectedOp=null,equationLocked=false;
+const symbol=o=>({'*':'×','+':'＋','-':'－'})[o];
+function mulType(a,b){const u=a%10*b,c=Math.floor(u/10),t=Math.floor(a/10)*b,s=t+c;return u<10?(s<10?(a%10===0?0:1):3):(s<10?2:(t<10?5:4))}
+function addOK(a,b){const c=+(a%10+b%10>=10);return c+ +(Math.floor(a/10)+Math.floor(b/10)+c>=10)<=1}
+function makeStory(template,types,storyNo){
+ for(let trial=0;trial<500;trial++){
+  const items=template.items.map((item,i)=>{
+   const candidates=[];for(let a=10;a<=79;a++){const bs=[];for(let b=2;b<=9;b++)if(mulType(a,b)===types[i])bs.push(b);if(bs.length)candidates.push({a,bs})}
+   candidates.sort((x,y)=>Math.abs(x.a-item.price)-Math.abs(y.a-item.price));
+   const v=pick(candidates.slice(0,Math.min(10,candidates.length)));
+   return {...item,price:v.a,b:pick(v.bs)};
+  });
+  const pairs=[];for(let i=0;i<4;i++)for(let j=i+1;j<4;j++)if(items[i].price!==items[j].price&&addOK(items[i].price,items[j].price))pairs.push([items[i],items[j]]);
+  if(!pairs.length)continue;
+  const story={intro:template.intro,items,storyNo};
+  const qs=items.map((it,i)=>({op:'*',a:it.price,b:it.b,result:it.price*it.b,type:types[i],story,text:`要買${it.b}${it.unit}${it.name}，要付多少元？`}));
+  const [x,y]=pick(pairs);qs.push({op:'+',a:x.price,b:y.price,result:x.price+y.price,story,text:`買一${x.unit}${x.name}和一${y.unit}${y.name}，一共要付多少元？`});
+  const [v,w]=pick(pairs),hi=v.price>w.price?v:w,lo=hi===v?w:v;
+  qs.push({op:'-',a:hi.price,b:lo.price,result:hi.price-lo.price,story,text:`買一${hi.unit}${hi.name}比買一${lo.unit}${lo.name}貴多少元？`});
+  return shuffle(qs);
+ }
+ throw Error('無法配出合適數值，請重新開始。');
+}
+function buildQueue(l){const templates=shuffle([...storyTemplates]).slice(0,2);const types=l===6?[...shuffle([0,1,2,3,4,5]),...shuffle([0,1,2,3,4,5]).slice(0,2)]:Array(8).fill(l);return templates.flatMap((t,i)=>makeStory(t,types.slice(i*4,i*4+4),i+1))}
+function arithmeticSteps(){
+ const a=q.a,b=q.b,borrow=q.op==='-'&&a%10<b%10,carry=q.op==='+'&&a%10+b%10>=10;
+ const u=q.op==='+'?a%10+b%10:(a%10+(borrow?10:0)-b%10);
+ const t=q.op==='+'?Math.floor(a/10)+Math.floor(b/10)+(carry?1:0):Math.floor(a/10)-(borrow?1:0)-Math.floor(b/10);
+ const out=[];
+ if(borrow)out.push({title:'向十位借 1',expr:`${Math.floor(a/10)} － 1 ＝`,value:Math.floor(a/10)-1,fields:{carryTens:Math.floor(a/10)-1,productTens:10},note:'十位借出 1 個十，剩下的十位填在上方；個位上方填 10，表示借來的 10 個一。'});
+ out.push({title:'計算個位',expr:`${borrow?'10 ＋ ':''}${a%10} ${symbol(q.op)} ${b%10} ＝`,value:u,fields:{answerOnes:u%10,...(carry?{carryTens:1}:{})},note:carry?'個位相加滿十，向十位進 1。':borrow?'把借來的 10 加到個位，再減去下面的個位。':'先計算個位。'});
+ out.push({title:'計算十位，完成答案',expr:q.op==='+'?`${Math.floor(a/10)} ＋ ${Math.floor(b/10)}${carry?' ＋ 1':''} ＝`:`${Math.floor(a/10)-(borrow?1:0)} － ${Math.floor(b/10)} ＝`,value:t,fields:{answerTens:t%10,...(t>=10?{answerHundreds:Math.floor(t/10)}:{})},note:t>=10?'十位相加滿十，將結果分填答案百位與十位。':'將結果填入答案十位。',done:true});
+ return out;
+}
+function showStep(){
+ $('productTens').style.gridColumn=q.op==='-'?'4':'3';
+ if(q.op==='*'){showMultiplicationStep();return}
+ const borrow=q.op==='-'&&q.a%10<q.b%10,carry=q.op==='+'&&q.a%10+q.b%10>=10;
+ $('sum').classList.remove('multilayer','extra-carry');$('productHundreds').hidden=true;$('carryHundreds').hidden=true;
+ $('productTens').hidden=!(mode&&borrow);$('carryTens').hidden=!(mode&&(borrow||carry));
+ $('topTens').classList.toggle('crossed',!!(mode&&borrow&&step>0));
+ $('help').hidden=mode!==2;$('hint').classList.toggle('vertical-prompt',mode===1);
+ fields.forEach(id=>{$(id).disabled=!!mode;$(id).classList.remove('active')});
+ $('check').textContent=mode?'檢查這一步':'作答';
+ $('hint').textContent='數字格按一下從 0 開始，繼續按可換數字。沒有百位時可留空或填 0。';
+ if(!mode)return;
+ const s=steps[step];$('stepLabel').textContent=`共 ${steps.length} 步｜目前第 ${step+1} 步｜完成後還剩 ${steps.length-step-1} 步`;
+ $('stepTitle').textContent=s.title;$('stepNote').textContent=s.note;$('equation').replaceChildren();
+ if(mode===1){$('hint').textContent=s.title+'：'+s.note}
+ else {const text=document.createElement('span');text.textContent=s.expr;$('equation').append(text);for(const place of [10,1]){const b=document.createElement('button');b.className='cell mini active';b.id=place===10?'miniTens':'miniOnes';b.setAttribute('aria-label',place===10?'小算式答案十位':'小算式答案個位');b.onclick=()=>cycle(b);$('equation').append(b)}}
+ Object.keys(s.fields).forEach(id=>{$(id).disabled=false;$(id).classList.add('active')});
+}
+function render(){stopReading();
+ q=queue[index];opChosen=false;selectedOp=null;step=0;attempts=0;pending=false;
+ $('storyLabel').textContent=`故事 ${q.story.storyNo}／2${index===6?'　換一家店囉！':''}`;
+ $('storyIntro').textContent=q.story.intro+q.story.items.map(it=>`${it.name}每${it.unit}${it.price}元`).join('，')+'。';$('priceList').replaceChildren();
+
+ $('question').textContent=`第 ${index+1} 題　${q.text}`;
+ $('caption').textContent=names[level]+'｜'+modes[mode];$('calculation').hidden=false;
+ $('topTens').classList.remove('crossed');operandIds.forEach(id=>{$(id).textContent='';$(id).disabled=false});equationLocked=false;
+ $('opSign').textContent='？';
+ steps=q.op==='*'?(mode===1?makeVerticalSteps():makeSteps()):arithmeticSteps().map(s=>mode===1?{...s,expr:null}:s);counts();$('mediaNote').textContent=''; reset(); blankOperation();
+}
+function blankOperation(){
+ $('help').hidden=true;fields.forEach(id=>{$(id).hidden=true});
+ ['answerHundreds','answerTens','answerOnes'].forEach(id=>{$(id).hidden=false;$(id).disabled=true;$(id).classList.remove('active')});
+ $('sum').classList.remove('multilayer','extra-carry');$('topTens').classList.remove('crossed');
+ $('hint').classList.remove('vertical-prompt');$('hint').textContent='點按直式左邊的「？」選擇 ＋、－、×，再填答案。';$('check').textContent='檢查答案';
+}
+function selectOperation(op){
+ if(pending)return;equationLocked=false;operandIds.forEach(id=>$(id).disabled=false);selectedOp=op;opChosen=true;step=0;
+ $('opSign').textContent=symbol(op);$('opSign').setAttribute('aria-label','目前'+symbol(op)+'，點按切換運算符號');
+ fields.forEach(id=>{$(id).textContent='';$(id).hidden=false});
+ if(op===q.op){reset();if(mode)prepareEquation();return}
+ blankOperation();$('hint').textContent='請依題意選擇符號並填答案，再按檢查。';
+ ['answerHundreds','answerTens','answerOnes'].forEach(id=>{$(id).disabled=false;$(id).classList.add('active')});
+}
+const operandIds=['topTens','topOnes','bottomTens','multiplier'];
+operandIds.forEach(id=>$(id).onclick=()=>cycle($(id)));
+function prepareEquation(){
+ blankOperation();$('check').textContent='檢查列式';$('hint').textContent='請從故事找出數字，填入上下兩排，選好運算符號，再按檢查列式。';
+}
+function validateOperands(){
+ if(operandIds.filter(id=>id!=='bottomTens').some(id=>$(id).textContent==='')){$('hint').textContent='請先填好上下兩排數字；下排沒有十位時可留空。';return false}
+ const a=Number($('topTens').textContent)*10+Number($('topOnes').textContent),b=Number($('bottomTens').textContent||0)*10+Number($('multiplier').textContent);
+ if(a!==q.a||b!==q.b){pending=true;wrong++;attempts++;counts();feedback(false,false);$('hint').textContent='請再讀題目，檢查上下兩排填的數字。';return false}
+ return true;
+}
+$('opSign').onclick=()=>{const ops=['+','-','*'];selectOperation(ops[(ops.indexOf(selectedOp)+1)%3])};
+let readingUtterance=null,readingToken=0;
+function stopReading(){
+ readingToken++;
+ if(window.speechSynthesis)window.speechSynthesis.cancel();
+ readingUtterance=null;
+ ['readStory','readQuestion'].forEach(id=>{$(id).classList.remove('speaking');$(id).setAttribute('aria-pressed','false')});
+}
+function readText(text,button){
+ if(pending)return;
+ stopReading();
+ if(!('speechSynthesis' in window)||!('SpeechSynthesisUtterance' in window)){$('mediaNote').textContent='這個瀏覽器未提供朗讀功能，請改用裝置上的 Safari、Chrome 或 Edge。';return}
+ const value=text.trim();if(!value)return;
+ $('feedbackAudio').pause();$('mediaNote').textContent='';
+ const utterance=new SpeechSynthesisUtterance(value);readingUtterance=utterance;
+ utterance.lang='zh-TW';utterance.rate=0.85;utterance.pitch=1;utterance.volume=1;
+ const voices=window.speechSynthesis.getVoices();
+ const voice=voices.find(v=>/^zh[-_]TW$/i.test(v.lang))||voices.find(v=>/^zh[-_](HK|Hant)/i.test(v.lang))||voices.find(v=>/^zh/i.test(v.lang));
+ if(voice)utterance.voice=voice;
+ const token=readingToken;
+ const clear=()=>{if(token!==readingToken)return;readingUtterance=null;button.classList.remove('speaking');button.setAttribute('aria-pressed','false')};
+ utterance.onend=clear;
+ utterance.onerror=e=>{if(token!==readingToken)return;clear();if(e.error!=='canceled'&&e.error!=='interrupted')$('mediaNote').textContent='朗讀未能播放，請確認裝置音量與中文語音設定，再點一次喇叭。'};
+ button.classList.add('speaking');button.setAttribute('aria-pressed','true');
+ try{window.speechSynthesis.speak(utterance)}catch(e){clear();$('mediaNote').textContent='朗讀未能播放，請再點一次喇叭。'}
+}
+$('readStory').onclick=()=>readText($('storyIntro').textContent,$('readStory'));
+$('readQuestion').onclick=()=>readText(q?q.text:'',$('readQuestion'));
+if(window.speechSynthesis)window.speechSynthesis.getVoices();
+document.addEventListener('visibilitychange',()=>{if(document.hidden)stopReading()});
+$('reset').onclick=()=>{if(!pending){equationLocked=false;operandIds.forEach(id=>{$(id).textContent='';$(id).disabled=false});if(selectedOp)selectOperation(selectedOp);else{reset();blankOperation()}}};$('start').onclick=start;$('again').onclick=start;['menuButton','finishMenu'].forEach(id=>$(id).onclick=()=>{cleanup();screen('menu')});$('back').onclick=()=>history.back();window.addEventListener('pagehide',cleanup);document.addEventListener('keydown',e=>{if(e.key==='Enter'&&e.target.tagName!=='BUTTON'&&!$('practice').hidden){e.preventDefault();$('check').click()}});
+})();
+</script></body></html>
